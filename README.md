@@ -28,7 +28,7 @@ python --version
 Kör kommandona i projektmappen:
 
 ```bash
-cd /home/hckrj/python/devlog
+cd /home/name/python/devlog
 ```
 
 ### Lägg till en anteckning
